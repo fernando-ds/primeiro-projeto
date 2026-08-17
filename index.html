@@ -8,10 +8,17 @@
 </head>
 <body>
   <div class="calculadora">
-    <input type="text" class="visor" id="visor" value="0" disabled>
+    <div class="cabecalho">
+      <span class="marca">SOLAR</span>
+      <div class="painel-solar"></div>
+    </div>
+
+    <div class="tela">
+      <input type="text" class="visor" id="visor" value="0" disabled>
+    </div>
 
     <div class="botoes">
-      <button class="btn cinza" data-acao="limpar">C</button>
+      <button class="btn cinza" data-acao="limpar">AC</button>
       <button class="btn cinza" data-acao="apagar">⌫</button>
       <button class="btn cinza" data-acao="operador" data-valor="%">%</button>
       <button class="btn laranja" data-acao="operador" data-valor="/">÷</button>
